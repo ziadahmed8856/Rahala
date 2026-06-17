@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hotel Booking</title>
+  <link rel="stylesheet" href="main.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="Nav-bar">
+    <nav>Travel</nav>
+    <div class="button">
+      <button><a class="button" href="/home/home.html">Home</a></button>
+      <button><a class="button" href="/about/about.html">About</a></button>
+      <button><a class="button" href="/Services/ser.html">Services</a></button>
+      <button><a class="button" href="/contact us/contact us.html">Contact us</a></button>
+      <button><a class="button" href="/Europe/France.html">Back</a></button>
+    </div>
+  </div>
+
+  <!-- Sidebar and Hamburger -->
+  <div id="sidebar" class="sidebar">
+    <a href="/login/Login.html"><i class="fas fa-user"></i> Login</a>
+    <a href="/Europe/Europe.html"><i class="fas fa-globe"></i> Europe</a>
+    <a href="/Middle East/project/OMG.html"><i class="fas fa-map-marker-alt"></i> Middle East</a>
+    <a href="/Southeast-Asia/Southeast-Asia.html"><i class="fas fa-map"></i> Southeast Asia</a>
+    <a href="/Latin America/index.html"><i class="fas fa-flag"></i> Latin America</a>
+  </div>
+  <div id="hamburger" class="hamburger">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <div>
+
+    <div class="hotel-card-ss fade-in">
+      <div class="image-slider-ss">
+        <img src="/Europe/Booking Hotel/img3/Mercure Paris 1.jpg" alt="Hotel image 1">
+        <img src="/Europe/Booking Hotel/img3/Mercure Paris 2.jpg" alt="Hotel image 2">
+        <img src="/Europe/Booking Hotel/img3/Mercure Paris 3.jpg" alt="Hotel image 3">
+        <img src="/Europe/Booking Hotel/img3/Mercure Paris 4.jpg" alt="Hotel image 4">
+      </div>
+      <div class="hotel-info-ss">
+        <h2>Mercure Paris Centre Tour Eiffel</h2>
+        <p class="location-ss">📍Paris, France</p>
+        <p class="stars-ss">⭐⭐⭐⭐</p>
+        <p class="description-ss">
+          Mercure Paris Centre Tour Eiffel is ideally located near the iconic Eiffel Tower, offering modern
+          accommodations and excellent amenities. The hotel features comfortable rooms with contemporary decor, a
+          fitness center, and an on-site restaurant serving delicious French cuisine. Its prime location provides guests
+          with easy access to popular landmarks like Champ de Mars, the Seine River, and Trocadéro Gardens. Whether
+          you're traveling for leisure or business, Mercure Paris Centre Tour Eiffel ensures a delightful stay in the
+          heart of Paris.
+        </p>
+
+        <div class="features-ss">
+          <span>📶 Free Wi-Fi</span>
+          <span>🍽️ On-site Restaurant</span>
+          <span>🏋️ Fitness Center</span>
+          <span>🚖 Airport Shuttle</span>
+          <span>🐾 Pet Friendly</span>
+        </div>
+
+        <p class="hotel-price-ss">$200 per night</p>
+        <a href="booking.html" class="book-btn-ss" onclick="bookHotel('Mercure Paris Centre Tour Eiffel')">Book Now</a>
+      </div>
+    </div>
+
+    <div class="hotel-card-ss fade-in">
+      <div class="image-slider-ss">
+        <img src="/Europe/Booking Hotel/img3/florida 1.jpg" alt="Hotel image 1">
+        <img src="/Europe/Booking Hotel/img3/florida 2.jpg" alt="Hotel image 2">
+        <img src="/Europe/Booking Hotel/img3/florida 3.jpg" alt="Hotel image 3">
+        <img src="/Europe/Booking Hotel/img3/florida 4.jpg" alt="Hotel image 4">
+      </div>
+      <div class="hotel-info-ss">
+        <h2>Floride-Etoile</h2>
+        <p class="location-ss">📍Paris, France</p>
+        <p class="stars-ss">⭐⭐⭐⭐</p>
+        <p class="description-ss">
+          Floride-Etoile is a charming hotel situated in the heart of Paris, between the Arc de Triomphe and Trocadéro.
+          The hotel offers elegant rooms with a blend of classic and modern styles, ensuring a cozy and relaxing
+          atmosphere. Guests can enjoy a delightful breakfast buffet, a 24-hour reception, and concierge services. With
+          its strategic location, Floride-Etoile allows easy access to landmarks such as the Champs-Élysées and Eiffel
+          Tower, making it an ideal choice for tourists exploring the City of Lights.
+        </p>
+
+        <div class="features-ss">
+          <span>📶 Free Wi-Fi</span>
+          <span>🍽️ Breakfast Buffet</span>
+          <span>🧳 Luggage Service</span>
+          <span>💼 Business Center</span>
+          <span>🚖 Airport Shuttle</span>
+        </div>
+
+        <p class="hotel-price-ss">$180 per night</p>
+        <a href="booking.html" class="book-btn-ss" onclick="bookHotel('Floride-Etoile')">Book Now</a>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

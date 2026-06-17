@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --travel-green: #058c17;
+  --travel-dark: #000;
+  --travel-focus: rgba(5, 140, 23, 0.28);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body,
+button,
+input,
+textarea,
+select,
+a {
+  font-family: 'Work Sans', Arial, sans-serif;
+}
+
+a,
+button,
+input[type="submit"],
+.cta-btn,
+.explore-btn,
+.social-link,
+.social-icons a {
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+.cta-btn:focus-visible,
+.explore-btn:focus-visible {
+  outline: 3px solid var(--travel-focus);
+  outline-offset: 3px;
+}
+
+button:active,
+input[type="submit"]:active,
+.cta-btn:active,
+.explore-btn:active,
+.social-link:active,
+.social-icons a:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+button:hover,
+input[type="submit"]:hover,
+.cta-btn:hover,
+.explore-btn:hover {
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+}
+
+.coming-soon {
+  cursor: not-allowed;
+  opacity: 0.78;
+}
+
+.form-message {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: none;
+}
+
+.form-message.success {
+  display: block;
+  color: #064f12;
+  background: #e6f6e8;
+  border: 1px solid rgba(5, 140, 23, 0.3);
+}
+
+.form-message.error {
+  display: block;
+  color: #7a1212;
+  background: #fdeaea;
+  border: 1px solid rgba(190, 30, 30, 0.25);
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input[type="email"] {
+  min-width: 190px;
+  flex: 1;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.newsletter-form button {
+  border: 1px solid var(--travel-green);
+  background: var(--travel-green);
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.site-footer a[href],
+footer a[href] {
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

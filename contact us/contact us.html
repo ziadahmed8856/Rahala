@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="contact us.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <!-- <link rel="icon" href="travel.png"> -->
+    <script defer src="contact us.js"></script>
+    <title>Contact Us - Travel.com</title>
+</head>
+
+<body>
+    <!-- Nav bar -->
+    <header>
+        <div class="Nav-bar">
+            <nav>Travel</nav>
+            <div class="button">
+                <button><a class="button" href="../home/home.html">Home</a></button>
+                <button><a class="button" href="../about/about.html">About</a></button>
+                <button><a class="button" href="../Services/ser.html">Services</a></button>
+                <button><a class="button" href="../contact us/contact us.html">Contact us</a></button>
+            </div>
+        </div>
+        <!-- Sidebar and Hamburger -->
+        <div id="sidebar" class="sidebar">
+            <a href="../login/Login.html"><i class="fas fa-user"></i> Login</a>
+            <a href="../Europe/Europe.html"><i class="fas fa-globe"></i> Europe</a>
+            <a href="../Middle East/project/OMG.html"><i class="fas fa-map-marker-alt"></i> Middle East</a>
+            <a href="../Southeast-Asia/Southeast-Asia.html"><i class="fas fa-map"></i> Southeast Asia</a>
+            <a href="../Latin America/index.html"><i class="fas fa-flag"></i> Latin America</a>
+        </div>
+        <div id="hamburger" class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Get in Touch</h1>
+            <p class="hero-subtitle">We're Here to Help with Your Travel Needs</p>
+        </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <div class="contact-kh">
+        <div class="contact-container">
+            <!-- Company Info Section -->
+            <section class="company-info">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Office Address</h3>
+                    <p>123 Travel Street<br>Adventure City, AC 12345<br>United States</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Phone Number</h3>
+                    <p>Main: <strong>+1 (555) 123-4567</strong><br>Support: <strong>+1 (555) 987-6543</strong><br>Hours: 24/7</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Address</h3>
+                    <p>General: <strong>info@travel.com</strong><br>Support: <strong>support@travel.com</strong><br>Partnerships: <strong>partners@travel.com</strong></p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Business Hours</h3>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed (Emergency Only)</p>
+                </div>
+            </section>
+
+            <!-- Contact Form and Map Section -->
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <section class="contact-form-section">
+                    <h2>Send us a Message</h2>
+                    <p class="aim-kh">At Travel.com we aim to help you find the best hotel deals and travel experiences. We'd love to hear from you!</p>
+
+                    <form class="contact-form-kh" method="post">
+                        <div class="form-group">
+                            <label class="name-kh" for="name"><i class="fas fa-user"></i> Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="email-kh" for="email"><i class="fas fa-envelope"></i> Email</label>
+                            <input type="email" id="email" name="email" placeholder="Your email address" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="subject-kh" for="subject"><i class="fas fa-heading"></i> Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Message subject (optional)">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="message-kh" for="message"><i class="fas fa-comment"></i> Your Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us what's on your mind..." rows="6" required></textarea>
+                        </div>
+
+                        <input class="send-kh" type="submit" value="Send Message">
+                    </form>
+                </section>
+
+                <!-- Map Section -->
+                <section class="map-section">
+                    <h2>Visit Us</h2>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.0060!3d40.7128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a327aeeac23%3A0x77e1958fa38cf400!2sNew%20York%2C%20NY%2010001!5e0!3m2!1sen!2sus!4v1234567890" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Social Media Section -->
+            <section class="social-section">
+                <h2>Follow Us On Social Media</h2>
+                <div class="social-links">
+                    <a href="#" class="social-link facebook" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="#" class="social-link twitter" title="Twitter">
+                        <i class="fab fa-twitter"></i>
+                        <span>Twitter</span>
+                    </a>
+                    <a href="#" class="social-link instagram" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="#" class="social-link youtube" title="YouTube">
+                        <i class="fab fa-youtube"></i>
+                        <span>YouTube</span>
+                    </a>
+                    <a href="#" class="social-link linkedin" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="../home/home.html">Home</a></li>
+                    <li><a href="../about/about.html">About Us</a></li>
+                    <li><a href="../Services/ser.html">Services</a></li>
+                    <li><a href="../contact us/contact us.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Destinations</h4>
+                <ul>
+                    <li><a href="../Europe/Europe.html"><i class="fas fa-globe"></i> Europe</a></li>
+                    <li><a href="../Middle East/project/OMG.html"><i class="fas fa-map-marker-alt"></i> Middle East</a></li>
+                    <li><a href="../Southeast-Asia/Southeast-Asia.html"><i class="fas fa-map"></i> Southeast Asia</a></li>
+                    <li><a href="../Latin America/index.html"><i class="fas fa-flag"></i> Latin America</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&#169 2025 Travel.com. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

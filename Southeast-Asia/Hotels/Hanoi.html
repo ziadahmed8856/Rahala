@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hotel Booking</title>
+  <link rel="stylesheet" href="main.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Nav bar -->
+  <header>
+    <div class="Nav-bar">
+      <nav>Travel</nav>
+      <div class="button">
+        <button><a class="button" href="/home/home.html">Home</a></button>
+        <button><a class="button" href="/about/about.html">About</a></button>
+        <button><a class="button" href="/Services/ser.html">Services</a></button>
+        <button><a class="button" href="/contact us/contact us.html">Contact us</a></button>
+        <button><a class="button" href="/Southeast-Asia/Southeast-Asia.html">Back</a></button>
+      </div>
+    </div>
+    <!-- Sidebar and Hamburger -->
+    <div id="sidebar" class="sidebar">
+      <a href="/login/Login.html"><i class="fas fa-user"></i> Login</a>
+      <a href="/Europe/Europe.html"><i class="fas fa-globe"></i> Europe</a>
+      <a href="/Middle East/project/OMG.html"><i class="fas fa-map-marker-alt"></i> Middle East</a>
+      <a href="/Southeast-Asia/Southeast-Asia.html"><i class="fas fa-map"></i> Southeast Asia</a>
+      <a href="/Latin America/index.html"><i class="fas fa-flag"></i> Latin America</a>
+    </div>
+    <div id="hamburger" class="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+
+
+    <div>
+
+
+      <div class="hotel-card-ss fade-in">
+        <div class="image-slider-ss">
+          <img src="img/MAY DE VILLE Crown Hotel1.jpg" alt="Hotel image 1">
+          <img src="img/MAY DE VILLE Crown Hotel2.jpg" alt="Hotel image 2">
+          <img src="img/MAY DE VILLE Crown Hotel3.jpg" alt="Hotel image 3">
+          <img src="img/MAY DE VILLE Crown Hotel4.jpg" alt="Hotel image 4">
+        </div>
+        <div class="hotel-info-ss">
+          <h2>MAY DE VILLE Crown Hotel</h2>
+          <p class="location-ss">📍Hoan Kiem, Hanoi</p>
+          <p class="stars-ss">⭐⭐⭐⭐⭐</p>
+          <p class="description-ss">
+            HOTEL De SOURIANT Premium Hanoi in Hanoi offers a 5-star experience with a rooftop swimming pool, spa and
+            wellness centre, fitness centre, sun terrace, and lush garden. Guests enjoy free WiFi throughout the
+            property, ensuring connectivity and comfort.
+            The hotel features a family-friendly restaurant serving local and Asian cuisines, a bar, and a coffee shop.
+            Additional amenities include a solarium, children’s playground, and bicycle parking. Guests can participate
+            in fitness classes and cycling activities.
+          </p>
+
+          <div class="features-ss">
+            <span>📶 Free Wi-Fi</span>
+            <span>🏊 Outdoor swimming pool</span>
+            <span>🏙⛵ beautiful view</span>
+            <span>🧖 Spa and wellness centre</span>
+            <span>🏋️ Fitness centre</span>
+            <span>🚗 Free Parking</span>
+            <span>🍽️ Restaurant</span>
+          </div>
+
+          <p class="hotel-price-ss">$250 per night</p>
+          <a href="booking.html" class="book-btn-ss" onclick="bookHotel('Dusit Thani Bangkok')">Book Now</a>
+        </div>
+      </div>
+
+      <div class="hotel-card-ss fade-in">
+        <div class="image-slider-ss">
+          <img src="img/Anatole Hotel Hanoi1.jpg" alt="Hotel image 1">
+          <img src="img/Anatole Hotel Hanoi2.jpg" alt="Hotel image 2">
+          <img src="img/Anatole Hotel Hanoi3.jpg" alt="Hotel image 3">
+          <img src="img/Anatole Hotel Hanoi4.jpg" alt="Hotel image 4">
+        </div>
+        <div class="hotel-info-ss">
+          <h2>Anatole Hotel Hanoi</h2>
+          <p class="location-ss">📍Hoan Kiem, Hanoi</p>
+          <p class="stars-ss">⭐⭐⭐⭐⭐</p>
+          <p class="description-ss">
+            Anatole Hotel Hanoi in Hanoi offers a 5-star experience with a rooftop swimming pool, sauna, fitness centre,
+            sun terrace, restaurant, bar, and free WiFi throughout the property.
+            Guests enjoy private check-in and check-out, a paid airport shuttle, steam room, hot tub, 24-hour front
+            desk, concierge service, and family rooms. Additional facilities include a pool bar, coffee shop, and
+            outdoor seating area.
+            The modern restaurant serves local, Asian, and European cuisines with brunch, lunch, dinner, and high tea.
+            Breakfast includes continental and buffet options with local specialities, warm dishes, fresh pastries, and
+            more.
+          </p>
+
+          <div class="features-ss">
+            <span>📶 Free Wi-Fi</span>
+            <span>🍽️ Restaurant</span>
+            <span>🧳 Luggage Service</span>
+            <span>💼 Business Center</span>
+            <span>🚖 Airport Shuttle</span>
+            <span>🚗 Free Parking</span>
+          </div>
+
+          <p class="hotel-price-ss">$300 per night</p>
+          <a href="booking.html" class="book-btn-ss" onclick="bookHotel('City Hotel')">Book Now</a>
+        </div>
+      </div>
+
+      <script src="main.js"></script>
+</body>
+
+</html>

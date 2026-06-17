@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hotel Booking</title>
+  <link rel="stylesheet" href="main.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="Nav-bar">
+    <nav>Travel</nav>
+    <div class="button">
+      <button><a class="button" href="/home/home.html">Home</a></button>
+      <button><a class="button" href="/about/about.html">About</a></button>
+      <button><a class="button" href="/Services/ser.html">Services</a></button>
+      <button><a class="button" href="/contact us/contact us.html">Contact us</a></button>
+      <button><a class="button" href="/Europe/Norway.html">Back</a></button>
+    </div>
+  </div>
+
+  <!-- Sidebar and Hamburger -->
+  <div id="sidebar" class="sidebar">
+    <a href="/login/Login.html"><i class="fas fa-user"></i> Login</a>
+    <a href="/Europe/Europe.html"><i class="fas fa-globe"></i> Europe</a>
+    <a href="/Middle East/project/OMG.html"><i class="fas fa-map-marker-alt"></i> Middle East</a>
+    <a href="/Southeast-Asia/Southeast-Asia.html"><i class="fas fa-map"></i> Southeast Asia</a>
+    <a href="/Latin America/index.html"><i class="fas fa-flag"></i> Latin America</a>
+  </div>
+  <div id="hamburger" class="hamburger">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <div>
+
+    <div class="hotel-card-ss fade-in">
+      <div class="image-slider-ss">
+        <img src="/Europe/Booking Hotel/img3/Geiranger 1.jpg" alt="Hotel image 1">
+        <img src="/Europe/Booking Hotel/img3/Geiranger 2.jpg" alt="Hotel image 2">
+        <img src="/Europe/Booking Hotel/img3/Geiranger 3.jpg" alt="Hotel image 3">
+        <img src="/Europe/Booking Hotel/img3/Geiranger 4.jpg" alt="Hotel image 4">
+      </div>
+      <div class="hotel-info-ss">
+        <h2>Havila Hotel Geiranger</h2>
+        <p class="location-ss">📍Geiranger, Norway</p>
+        <p class="stars-ss">⭐⭐⭐⭐⭐</p>
+        <p class="description-ss">
+          Havila Hotel Geiranger is nestled in the picturesque Geiranger Fjord, offering breathtaking views and
+          luxurious amenities. The hotel features modern rooms with Scandinavian design, an on-site restaurant serving
+          local cuisine, and a terrace overlooking the fjord. Guests can enjoy activities such as hiking, kayaking, and
+          boat tours in one of Norway's most stunning natural landscapes.
+        </p>
+
+        <div class="features-ss">
+          <span>📶 Free Wi-Fi</span>
+          <span>🍽️ Restaurant</span>
+          <span>🏞️ Scenic Views</span>
+          <span>🚗 Free Parking</span>
+          <span>🛶 Adventure Tours</span>
+        </div>
+
+        <p class="hotel-price-ss">$200 per night</p>
+        <a href="booking.html" class="book-btn-ss" onclick="bookHotel('Havila Hotel Geiranger')">Book Now</a>
+      </div>
+    </div>
+
+    <div class="hotel-card-ss fade-in">
+      <div class="image-slider-ss">
+        <img src="/Europe/Booking Hotel/img3/Grand Fjord 1.jpg" alt="Hotel image 1">
+        <img src="/Europe/Booking Hotel/img3/Grand Fjord 2.jpg" alt="Hotel image 2">
+        <img src="/Europe/Booking Hotel/img3/Grand Fjord 3.jpg" alt="Hotel image 3">
+        <img src="/Europe/Booking Hotel/img3/Grand Fjord 4.jpg" alt="Hotel image 4">
+      </div>
+      <div class="hotel-info-ss">
+        <h2>Grande Fjord Hotel</h2>
+        <p class="location-ss">📍Geiranger, Norway</p>
+        <p class="stars-ss">⭐⭐⭐⭐⭐</p>
+        <p class="description-ss">
+          Grande Fjord Hotel offers a unique blend of luxury and natural beauty in the heart of Geiranger. This boutique
+          hotel features elegantly designed rooms, a gourmet restaurant, and a cozy lounge area with panoramic views of
+          the fjord. Perfect for a tranquil getaway, the hotel also arranges activities such as cycling, fishing, and
+          guided fjord excursions.
+        </p>
+
+        <div class="features-ss">
+          <span>📶 Free Wi-Fi</span>
+          <span>🍽️ Restaurant</span>
+          <span>🏞️ Panoramic Views</span>
+          <span>🚗 Free Parking</span>
+          <span>🚲 Bike Rentals</span>
+        </div>
+
+        <p class="hotel-price-ss">$220 per night</p>
+        <a href="booking.html" class="book-btn-ss" onclick="bookHotel('Grande Fjord Hotel')">Book Now</a>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
